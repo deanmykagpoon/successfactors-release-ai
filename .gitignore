@@ -1,0 +1,19 @@
+# Environment
+.env
+venv/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# SAP release notes are SAP's copyrighted content, not ours to redistribute.
+# Regenerate locally by dropping your own release notes PDF into these folders.
+SF release input file/
+release_notes/
+Streamlit Output/
+
+# Generated vector store — regenerate via loader.py
+chroma_db/
