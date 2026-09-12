@@ -2,6 +2,8 @@
 
 Three AI tools that turn SAP SuccessFactors release notes into answers.
 
+![Structured module-by-module analysis](Thumbnail/analysis-output.jpg)
+
 ---
 
 ## The problem
@@ -162,6 +164,6 @@ The generated vector store is also excluded — it is rebuilt from your own docu
 
 ## Author
 
-Built by Dean Agpoon — Solution Architect / Senior Business Analyst, HR Technology, with 19+ years across SAP SuccessFactors, PeopleSoft, and Taleo.
+Built by Dean Agpoon — Associate Director, Solution Architect, HR Technology, with two decades across SAP SuccessFactors, PeopleSoft, and Taleo.
 
 This is a personal project, built independently of any employer.

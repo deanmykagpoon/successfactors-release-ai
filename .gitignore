@@ -17,3 +17,6 @@ Streamlit Output/
 
 # Generated vector store — regenerate via loader.py
 chroma_db/
+
+release_notes/
+SF release input file/
