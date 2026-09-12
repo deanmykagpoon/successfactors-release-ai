@@ -162,6 +162,14 @@ The generated vector store is also excluded — it is rebuilt from your own docu
 
 ---
 
+## Source material
+
+This tool analyses publicly available SAP SuccessFactors release notes, published by SAP in the [What's New Viewer](https://help.sap.com/whats-new/). The sample output shown above is illustrative only — always refer to the What's New Viewer as the authoritative source. No SAP documents are redistributed in this repository; you supply your own downloaded release notes as input.
+
+SAP and SuccessFactors are trademarks of SAP SE. This project is independent and not affiliated with or endorsed by SAP.
+
+---
+
 ## Author
 
 Built by Dean Agpoon — Associate Director, Solution Architect, HR Technology, with two decades across SAP SuccessFactors, PeopleSoft, and Taleo.
